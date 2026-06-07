@@ -121,7 +121,8 @@ private IEnumerator FlashDeTiro()
 }
 ```
 
-<img width="780" height="640" alt="image" src="https://github.com/user-attachments/assets/0a79d684-4d35-4e4e-8baa-f9958c5c4355" />
+<img width="396" height="537" alt="image" src="https://github.com/user-attachments/assets/b4ac29cc-6852-47c4-87be-376cb5a66147" />
+
 
 ---
 
